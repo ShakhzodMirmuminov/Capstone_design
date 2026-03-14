@@ -1,0 +1,12 @@
+<launch>
+  <node name="turtlesim"
+        pkg="turtlesim"
+        type="turtlesim_node"
+        output="screen"/>
+
+  <node name="hw1_U2210146"
+        pkg="my_robot_pck"
+        type="hw1_U2210146.py"
+        output="screen"/>
+
+</launch>
